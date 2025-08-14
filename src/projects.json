@@ -1,0 +1,195 @@
+[
+  {
+    "title": "Multi-Agent Conversational AI System",
+    "summary": "LLM + RAG chatbot with custom CRM, memory & document QA (CSV/PDF). Built for the Okada & Company Hackathon.",
+    "tags": [
+      "Python 3.9+",
+      "FastAPI",
+      "Together AI (Mixtral-8x7B)",
+      "LangChain",
+      "FAISS",
+      "HuggingFace",
+      "SentenceTransformers",
+      "MongoDB (Docker)",
+      "Docker Compose"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Swetha-Kambham/multi_agent_conversational_ai_system"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7350249918533443585/"
+      }
+    ]
+  },
+  {
+    "title": "SWOT Segment Insights Agent",
+    "summary": "Generates SWOT-style insights with auth/history. Frontend on Vercel, backend on Render.",
+    "tags": [
+      "Next.js 15",
+      "React 19",
+      "TypeScript",
+      "Tailwind",
+      "Firebase Auth",
+      "React Markdown",
+      "Vercel",
+      "FastAPI",
+      "Python 3.11+",
+      "Transformers (CardiffNLP)",
+      "Groq API (LLaMA 3)",
+      "CORS",
+      "Pydantic",
+      "Uvicorn",
+      "Docker",
+      "Docker Compose",
+      "Render"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Swetha-Kambham/swot-segment-insights-agent"
+      }
+    ]
+  },
+  {
+    "title": "Sentiment Insight API",
+    "summary": "Sentiment classification (CardiffNLP) + insight generation (Groq / LLaMA 3) behind a FastAPI service.",
+    "tags": [
+      "Python 3.11",
+      "FastAPI",
+      "Hugging Face Transformers",
+      "CardiffNLP",
+      "Groq API",
+      "Uvicorn"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Swetha-Kambham/sentiment_insight_api"
+      }
+    ]
+  },
+  {
+    "title": "Emotion-Based Music Player",
+    "summary": "Detects facial emotion and recommends music; presented at ISPR 2025 and recognized by AI World.",
+    "tags": [
+      "DeepFace",
+      "OpenCV",
+      "React",
+      "AWS"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Swetha-Kambham/MusicPlayer"
+      },
+      {
+        "label": "Devpost",
+        "url": "https://devpost.com/software/emotion-based-music-player-system-ebmps?ref_content=my-projects-tab&ref_feature=my_projects"
+      },
+      {
+        "label": "ISPR 2025",
+        "url": "https://www.linkedin.com/posts/swetha-kambham-564096140_ispr2025-musicrecommendationsystem-deeplearning-activity-7311117611902066688-ai7C/"
+      }
+    ]
+  },
+  {
+    "title": "Investment Document Analysis Pipeline",
+    "summary": "Automated KPI extraction from PDFs using OCR/NLP/BART; 92% accuracy; 80% manual effort reduction.",
+    "tags": [
+      "Python",
+      "pdfplumber",
+      "regex (re)",
+      "Transformers (BART)",
+      "pandas",
+      "openpyxl",
+      "Streamlit"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Swetha-Kambham/nvestment-doc-analysis"
+      }
+    ]
+  },
+  {
+    "title": "SLM for Agent Routing & Communication",
+    "summary": "End-to-end reference for intent-driven agent routing with FastAPI model server, Node backend, Angular UI, and Dash metrics.",
+    "tags": [
+      "Python 3.12",
+      "PyTorch",
+      "Transformers/Datasets",
+      "FastAPI",
+      "Uvicorn",
+      "Node.js 20",
+      "Express",
+      "Axios",
+      "CORS",
+      "dotenv",
+      "Angular",
+      "Dash 3+",
+      "Plotly"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Swetha-Kambham/slm-routing"
+      }
+    ]
+  },
+  {
+    "title": "E-Commerce: Handmade & Customized Products",
+    "summary": "Full-stack marketplace for artisans; GraphQL API, Stripe payments, S3 media storage, EC2 deployment.",
+    "tags": [
+      "React.js",
+      "Spring Boot",
+      "GraphQL",
+      "Spring Security",
+      "JWT",
+      "OAuth 2.0",
+      "MySQL",
+      "Stripe",
+      "AWS S3",
+      "Docker",
+      "AWS EC2"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Swetha-Kambham/e-commerce-application"
+      }
+    ]
+  },
+  {
+    "title": "Who Wants to Be a Millionaire \u2014 Android",
+    "summary": "Quiz game app with intuitive UI and game progression.",
+    "tags": [
+      "Kotlin",
+      "Jetpack Compose"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Swetha-Kambham/who-wants-to-be-a-millionaire"
+      }
+    ]
+  },
+  {
+    "title": "COVID-19 Mortality Data Analysis",
+    "summary": "Interactive dashboards tracking 180+ countries and identifying high-risk regions.",
+    "tags": [
+      "Python",
+      "Dash",
+      "Plotly Express",
+      "pandas"
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Swetha-Kambham/covid-19-mortality-data-analysis"
+      }
+    ]
+  }
+]
